@@ -118,7 +118,7 @@ Volunteer message
 
 ---
 
-## 4. Limitations (say these in the viva)
+## 4. Limitations 
 
 - Academic prototype for decision support. It does not replace a clinician, and the urgency rules and safety
   keywords are not clinically validated.
