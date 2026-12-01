@@ -1,0 +1,7 @@
+streamlit>=1.50
+ollama>=0.4
+sentence-transformers
+numpy
+pandas
+pypdf
+pytest
