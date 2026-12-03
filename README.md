@@ -43,7 +43,7 @@ The browser opens at http://localhost:8501.
 **Optional checks**
 
 ```powershell
-python -m pytest tests -q        # 41 automated tests, no Ollama needed
+python -m pytest tests -q        # 19 automated tests, no Ollama needed
 python -m utils.slm_rag          # runs 4 demo cases through the full pipeline in the terminal
 ```
 
@@ -114,11 +114,11 @@ Volunteer message
 | `utils/store.py` | SQLite storage, migrations, stats, export |
 | `utils/ui.py` | Shared CSS, urgency badges, source cards |
 | `knowledge/sources/*.pdf` | The four guideline PDFs (add more PDFs here; the index rebuilds automatically) |
-| `tests/` | Automated tests with a fake model |
+| `tests/` | Unit tests for the NLP rules and urgency logic (run without a model) |
 
 ---
 
-## 4. Limitations 
+## 4. Limitations
 
 - Academic prototype for decision support. It does not replace a clinician, and the urgency rules and safety
   keywords are not clinically validated.
@@ -127,6 +127,8 @@ Volunteer message
 - The guidelines are hospital-oriented. Some camp-level first-aid topics are covered thinly, and the
   assistant says so when the passages don't cover a question.
 - Single computer with SQLite, not a multi-site production deployment.
+- The test suite covers the NLP and urgency rules only. It does not test the retrieval, the model's answers,
+  or the user interface.
 
 Maintenance: `python -m utils.admin_clean` lists old test rows with no patient name (`--apply` removes them
 after making a backup).
