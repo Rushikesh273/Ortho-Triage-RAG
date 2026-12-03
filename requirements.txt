@@ -1,7 +1,18 @@
+# Web app
 streamlit>=1.50
+
+# Local language model client (Ollama must be installed separately)
 ollama>=0.4
-sentence-transformers
+
+# Embeddings for retrieval (pulls in torch and huggingface-hub automatically)
+sentence-transformers>=2.2
+
+# Numerical work, BM25 ranking, and dashboard tables
 numpy
 pandas
+
+# Reading guideline PDFs
 pypdf
+
+# Automated tests
 pytest
